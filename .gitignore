@@ -1,0 +1,36 @@
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+.vite/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+.aws/
+.codex/
+.agents/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local archives and retired fixtures
+/reference/
+/SHA256SUMS
+/screenshots/*.png
+/tests/visual/baseline/
+/tests/visual/glass/
+/public/work/*/walk.mp4

@@ -1,0 +1,18 @@
+#choices {
+  display: flex;
+  flex-wrap: wrap;
+}
+#choices button {
+  border: 1px solid #4d5477;
+  border-radius: 50px;
+  padding: 0.58em 1em;
+}
+#choices button[aria-pressed='true'] {
+  background: #dce1ff;
+  color: var(--selected-ink);
+}
+.services p {
+  min-height: 4em;
+  font-size: clamp(16px, 1.42vw, 26px);
+  margin-bottom: 1.5vh;
+}

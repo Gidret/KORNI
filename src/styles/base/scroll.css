@@ -1,0 +1,26 @@
+html {
+  scroll-snap-type: y proximity;
+  --pad: 3.2vw;
+}
+html.locked {
+  overflow: hidden;
+}
+body {
+  height: auto;
+}
+#snaps div {
+  height: 100vh;
+  height: 100dvh;
+  scroll-snap-align: start;
+}
+.world {
+  background: #000;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+  display: inline-block;
+}
+a:hover {
+  color: var(--ice);
+}

@@ -1,0 +1,149 @@
+@media (max-width: 760px) and (orientation: portrait), (max-width: 580px) {
+  #menu {
+    display: grid;
+    gap: 7px;
+    padding: 12px 4px;
+  }
+
+  #menu i {
+    background: white;
+    height: 2px;
+  }
+
+  nav {
+    display: none;
+    top: 48px;
+    width: 100%;
+    background: #0c0f1f;
+    border-radius: 20px;
+    padding: 25px;
+    justify-content: space-between;
+  }
+
+  .intro {
+    display: grid;
+    justify-items: center;
+  }
+
+  .intro p {
+    max-width: 370px;
+    line-height: 1.18;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: var(--gap-md);
+  }
+
+  .primary {
+    padding: 0.85em 1.6em;
+  }
+
+  .copy,
+  .flipped .copy,
+  .services .copy {
+    width: 88%;
+    left: 6%;
+  }
+
+  .project .copy {
+    top: 70%;
+    text-align: center;
+  }
+
+  .project .tag {
+    justify-content: center;
+  }
+
+  .tag {
+    font-size: 12px;
+  }
+
+  .project h2,
+  .flipped h2,
+  h2 {
+    font-size: min(13vw, 7.8vh);
+    margin: 2vh 0;
+  }
+
+  .copy p {
+    margin: 0 0 2.5vh;
+    font-size: 17px;
+  }
+
+  .art,
+  .flipped .art {
+    width: 76%;
+    left: 12%;
+    top: 30%;
+    height: 34vh;
+  }
+
+  .phone {
+    height: 33vh;
+    padding: 3px;
+  }
+
+  .mic svg {
+    width: 18px;
+  }
+
+  .screen span {
+    font-size: 12px;
+  }
+
+  .web {
+    width: min(65vw, 40vh);
+    font-size: min(1.7vw, 1.05vh);
+  }
+
+  .services .copy,
+  .about .copy,
+  .end .copy {
+    padding: 20px 0;
+    text-shadow:
+      0 0 22px #000,
+      0 2px 5px #000;
+  }
+
+  .services p {
+    min-height: 5.4em;
+  }
+
+  .end .copy {
+    top: 68%;
+  }
+
+  #choices button {
+    background: #0c1023cc;
+  }
+
+  #forward {
+    position: static;
+    transform: none;
+  }
+}
+@media (max-height: 560px) {
+  .primary,
+  .link {
+    font-size: 14px;
+  }
+
+  #choices button {
+    padding: 0.38em 0.7em;
+  }
+
+  .copy p {
+    font-size: var(--font-small);
+  }
+
+  .services p {
+    min-height: 3em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

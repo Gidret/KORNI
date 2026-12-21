@@ -1,0 +1,116 @@
+.project .art {
+  height: auto;
+  aspect-ratio: 1.61;
+  max-height: 58vh;
+}
+.work-frame {
+  display: grid;
+  overflow: hidden;
+  border-radius: clamp(8px, 1vw, 24px);
+  transform: rotateY(-12deg) rotateZ(3deg);
+  transition:
+    transform 0.55s,
+    box-shadow 0.55s;
+  box-shadow:
+    0 0 0 1px #ffffff40,
+    0 22px 70px #0007;
+}
+.flipped .work-frame {
+  transform: rotateY(12deg) rotateZ(-3deg);
+}
+.project:has(a:is(:hover, :focus-visible)) .work-frame {
+  transform: scale(1.04);
+  box-shadow: 0 0 55px color-mix(in srgb, var(--work-tone) 20%, transparent);
+}
+.work-frame img {
+  width: 100%;
+  aspect-ratio: 1.61;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+/* .project.active:not([inert]) .work-frame img {
+  animation: drift 9s ease-in-out infinite alternate;
+} */
+@keyframes drift {
+  from {
+    transform: scale(1.001);
+  }
+  to {
+    transform: scale(1.06) translateY(-1%);
+  }
+}
+.project[data-scene='sweetshop'] h2 {
+  font-size: min(6.2vw, 11vh);
+}
+.project[data-scene='hackathon'] h2 {
+  font-size: min(4.65vw, 9vh);
+  letter-spacing: -0.065em;
+}
+.project .copy {
+  text-shadow: 0 2px 16px #000;
+}
+.project .primary {
+  text-shadow: none;
+}
+.experiment {
+  display: block;
+  margin-top: 1em;
+}
+@media (max-width: 760px) and (orientation: portrait), (max-width: 580px) {
+  .project .art {
+    width: min(81vw, 52svh);
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .project[data-scene='sweetshop'] h2 {
+    font-size: min(11vw, 6.4svh);
+  }
+  .project[data-scene='hackathon'] h2 {
+    font-size: min(10.6vw, 6svh);
+  }
+  .project .copy {
+    top: 68%;
+  }
+  .project p {
+    max-width: 22em;
+    margin-inline: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .project .work-frame,
+  .project.active:not([inert]) .work-frame img {
+    animation: none;
+    transition: none;
+  }
+}
+@media (min-width: 761px), (min-width: 581px) and (orientation: landscape) {
+  .project[data-scene='hackathon'] .copy {
+    left: 60%;
+    width: 36%;
+  }
+  .project[data-scene='hackathon'] h2 {
+    font-size: min(4.4vw, 8.6vh);
+  }
+  .project[data-scene='hide'] .art {
+    left: 59%;
+    width: 35%;
+  }
+}
+.work-frame img {
+  grid-area: 1/1;
+}
+.work-frame .work-detail {
+  opacity: 0;
+  transition: opacity 0.48s;
+}
+.project:has(a:is(:hover, :focus-visible)) .work-detail.ready {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .work-frame .work-detail {
+    transition: none;
+  }
+}
+
+.project.active .work-frame{view-transition-name:var(--transition-name)}

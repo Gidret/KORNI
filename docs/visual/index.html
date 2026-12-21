@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>KORNEV — Сравнение графики</title>
+    <style>
+      @font-face {
+        font-family: Inter;
+        src: url('../../public/fonts/Inter.woff2') format('woff2');
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #08090d;
+        color: #f8f9ff;
+        font:
+          15px/1.5 Inter,
+          Arial,
+          sans-serif;
+        color-scheme: dark;
+      }
+      main {
+        max-width: 1660px;
+        margin: auto;
+        padding: clamp(12px, 3vw, 40px);
+      }
+      header,
+      footer,
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px 22px;
+      }
+      header {
+        justify-content: space-between;
+        margin-bottom: 20px;
+      }
+      h1 {
+        font-size: clamp(22px, 3vw, 36px);
+        letter-spacing: -0.05em;
+        margin: 0;
+      }
+      h1 span {
+        font-weight: 400;
+        color: #aeb5cf;
+      }
+      a {
+        color: #b6c3ff;
+        text-underline-offset: 4px;
+      }
+      select {
+        background: #141723;
+        padding: 9px 16px;
+        border: 1px solid #434962;
+        border-radius: 8px;
+        font: inherit;
+        max-width: 100%;
+      }
+      figure {
+        position: relative;
+        isolation: isolate;
+        margin: 0 auto;
+        width: min(100%, calc(var(--ratio) * 70vh));
+        aspect-ratio: var(--ratio);
+        background: black;
+        outline: 1px solid #333955;
+        --edge: 50%;
+      }
+      img,
+      input {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        margin: 0;
+      }
+      #after {
+        clip-path: inset(0 0 0 var(--edge));
+      }
+      figure:after {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: var(--edge);
+        width: 2px;
+        background: #99aeff;
+        pointer-events: none;
+        transform: translateX(-1px);
+      }
+      figure:focus-within {
+        outline: 2px solid #99aeff;
+      }
+      input {
+        opacity: 0;
+        cursor: ew-resize;
+        touch-action: pan-y;
+      }
+      footer {
+        justify-content: space-between;
+        margin-top: 18px;
+      }
+      p {
+        margin: 0;
+        color: #b0b6cc;
+        font-size: 14px;
+      }
+      @media (max-width: 660px) {
+        footer p {
+          order: 3;
+          width: 100%;
+        }
+        nav {
+          gap: 10px;
+        }
+        select {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>KORNEV <span>/ Сравнение</span></h1>
+        <nav>
+          <select aria-label="Кадр">
+            <option value="1603-scene-0">01 · Корни</option>
+            <option value="1603-scene-0.5">01–02 · Рост побега</option>
+            <option value="1603-scene-1">02 · SIGNAL</option>
+            <option value="1603-scene-2">03 · Конкурсы</option>
+            <option value="1603-scene-4">05 · Услуги</option>
+            <option value="1603-scene-8.75">09–10 · Рост К</option>
+            <option value="1603-scene-9">10 · Финал</option>
+            <option value="390-scene-0">Телефон · Корни</option>
+            <option value="390-scene-9">Телефон · Финал</option>
+          </select>
+          <a href="after/hero-particles.png">Частицы</a>
+          <a href="kornev-glass.mp4">Видео</a>
+        </nav>
+      </header>
+      <figure style="--ratio: 1.779134">
+        <img id="before" alt="Исходная версия" />
+        <img id="after" alt="Обновлённый движок" />
+        <input
+          type="range"
+          aria-label="Доля исходного кадра слева"
+          min="0"
+          max="100"
+          value="50"
+          step="0.1"
+        />
+      </figure>
+      <footer>
+        <a id="original">До</a>
+        <p>Перетащите границу или используйте стрелки ← и →</p>
+        <a id="updated">После</a>
+      </footer>
+    </main>
+    <script>
+      const slider = document.querySelector('input'),
+        scene = document.querySelector('select'),
+        frame = document.querySelector('figure')
+      function render() {
+        const name = scene.value + '.png'
+        frame.style.setProperty('--ratio', name.startsWith('390') ? 390 / 844 : 1603 / 901)
+        document.querySelector('#original').href = document.querySelector('#before').src =
+          'before/' + name
+        document.querySelector('#updated').href = document.querySelector('#after').src = 'after/' + name
+      }
+      scene.onchange = render
+      slider.oninput = () => frame.style.setProperty('--edge', slider.value + '%')
+      render()
+    </script>
+  </body>
+</html>

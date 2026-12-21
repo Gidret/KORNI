@@ -1,0 +1,134 @@
+[
+  {
+    "mode": "published",
+    "width": 1603,
+    "height": 901,
+    "i": 0,
+    "svg": [
+      72.140625,
+      285.171875,
+      1458.71875,
+      222.53125
+    ],
+    "webgl": true,
+    "scene": "home active",
+    "scroll": 0,
+    "pathCount": 4
+  },
+  {
+    "mode": "published",
+    "width": 1603,
+    "height": 901,
+    "i": 9,
+    "svg": [
+      72.140625,
+      5556.02197265625,
+      1458.71875,
+      222.53125
+    ],
+    "webgl": true,
+    "scene": "end active",
+    "scroll": 9,
+    "pathCount": 4
+  },
+  {
+    "mode": "published",
+    "width": 390,
+    "height": 844,
+    "i": 0,
+    "svg": [
+      13.65625,
+      301.4921875,
+      362.6875,
+      55.328125
+    ],
+    "webgl": true,
+    "scene": "home active",
+    "scroll": 0,
+    "pathCount": 4
+  },
+  {
+    "mode": "published",
+    "width": 390,
+    "height": 844,
+    "i": 9,
+    "svg": [
+      13.65625,
+      5238.89208984375,
+      362.6875,
+      55.328125
+    ],
+    "webgl": true,
+    "scene": "end active",
+    "scroll": 9,
+    "pathCount": 4
+  },
+  {
+    "mode": "local",
+    "width": 1603,
+    "height": 901,
+    "i": 0,
+    "svg": [
+      72.140625,
+      285.171875,
+      1458.71875,
+      222.53125
+    ],
+    "webgl": true,
+    "scene": "home active",
+    "scroll": 0,
+    "pathCount": 4,
+    "equalPaths": true
+  },
+  {
+    "mode": "local",
+    "width": 1603,
+    "height": 901,
+    "i": 9,
+    "svg": [
+      72.140625,
+      5556.02197265625,
+      1458.71875,
+      222.53125
+    ],
+    "webgl": true,
+    "scene": "end active",
+    "scroll": 9,
+    "pathCount": 4,
+    "equalPaths": true
+  },
+  {
+    "mode": "local",
+    "width": 390,
+    "height": 844,
+    "i": 0,
+    "svg": [
+      13.65625,
+      301.4921875,
+      362.6875,
+      55.328125
+    ],
+    "webgl": true,
+    "scene": "home active",
+    "scroll": 0,
+    "pathCount": 4,
+    "equalPaths": true
+  },
+  {
+    "mode": "local",
+    "width": 390,
+    "height": 844,
+    "i": 9,
+    "svg": [
+      13.65625,
+      5238.89208984375,
+      362.6875,
+      55.328125
+    ],
+    "webgl": true,
+    "scene": "end active",
+    "scroll": 9,
+    "pathCount": 4,
+    "equalPaths": true
+  }
+]

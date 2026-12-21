@@ -1,0 +1,71 @@
+.actions {
+  justify-content: center;
+  gap: clamp(20px, 3vw, 60px);
+  margin-top: 3.7vh;
+}
+button {
+  transition:
+    background 0.25s,
+    color 0.25s,
+    box-shadow 0.25s;
+}
+.primary,
+.link {
+  font-size: clamp(16px, 1.25vw, 24px);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+.primary {
+  color: #06091a;
+  background: linear-gradient(115deg, #98adff, #7086ff 70%);
+  border-radius: 50px;
+  padding: 1em 2em;
+  box-shadow: inset 0 1px 2px #e5eaff77;
+}
+.primary:hover {
+  box-shadow:
+    0 0 38px #5066ff80,
+    inset 0 1px 4px white;
+  color: black;
+  background: #a2b5ff;
+}
+.link {
+  border-bottom: 1px solid #ffffff80;
+  padding: 0.24em 0;
+}
+footer {
+  font-size: 14px;
+}
+#status {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+#forward {
+  gap: 10px;
+  color: #cdd1e1;
+}
+#forward:hover {
+  color: white;
+}
+#forward i {
+  height: 23px;
+  width: 15px;
+  border-radius: 9px;
+  border: 1px solid;
+  display: grid;
+  justify-content: center;
+  padding-top: 4px;
+}
+#forward i:after {
+  content: '';
+  width: 3px;
+  height: 6px;
+  background: var(--blue);
+  border-radius: 5px;
+  animation: wheel 2s ease-in-out infinite;
+}
+@keyframes wheel {
+  50% {
+    transform: translateY(6px);
+  }
+}

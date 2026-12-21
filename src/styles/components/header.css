@@ -1,0 +1,36 @@
+header,
+footer {
+  position: absolute;
+  left: var(--pad);
+  right: var(--pad);
+  justify-content: space-between;
+  z-index: var(--layer-nav);
+}
+header {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.brand {
+  /* gap: 13px; */
+  font-size: 1.12em;
+}
+nav,
+#forward {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+nav {
+  font-weight: 400;
+}
+nav button[aria-current],
+nav button:hover {
+  color: #a2afff;
+}
+.contact {
+  border-bottom: 1px solid #9faeff;
+  padding: 5px 0;
+}
+#menu {
+  display: none;
+}

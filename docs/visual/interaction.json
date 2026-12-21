@@ -1,0 +1,109 @@
+{
+  "browser": "152.0.7977.64",
+  "before": {
+    "viewport": {
+      "width": 768,
+      "height": 512
+    },
+    "frames": 160,
+    "avgMs": 278.11312499999997,
+    "fps": 3.5956591405026286,
+    "p95": 316.6999999999971,
+    "samples": [
+      {
+        "frames": 40,
+        "documents": 4,
+        "nodes": 721,
+        "jsEventListeners": 39,
+        "heap": 3668100,
+        "calls": 0,
+        "max": 0
+      },
+      {
+        "frames": 80,
+        "documents": 4,
+        "nodes": 721,
+        "jsEventListeners": 39,
+        "heap": 3672012,
+        "calls": 0,
+        "max": 0
+      },
+      {
+        "frames": 120,
+        "documents": 4,
+        "nodes": 721,
+        "jsEventListeners": 39,
+        "heap": 3673216,
+        "calls": 0,
+        "max": 0
+      },
+      {
+        "frames": 160,
+        "documents": 4,
+        "nodes": 721,
+        "jsEventListeners": 39,
+        "heap": 3676416,
+        "calls": 0,
+        "max": 0
+      }
+    ],
+    "rest": {
+      "mask": "",
+      "extraCalls": 0,
+      "glError": 0
+    }
+  },
+  "after": {
+    "viewport": {
+      "width": 768,
+      "height": 512
+    },
+    "frames": 160,
+    "avgMs": 238.74124999999998,
+    "fps": 4.188635185582718,
+    "p95": 283.40000000000146,
+    "samples": [
+      {
+        "frames": 40,
+        "documents": 4,
+        "nodes": 723,
+        "jsEventListeners": 50,
+        "heap": 3583544,
+        "calls": 40,
+        "max": 11023
+      },
+      {
+        "frames": 80,
+        "documents": 4,
+        "nodes": 723,
+        "jsEventListeners": 50,
+        "heap": 3604808,
+        "calls": 82,
+        "max": 11024
+      },
+      {
+        "frames": 120,
+        "documents": 4,
+        "nodes": 723,
+        "jsEventListeners": 50,
+        "heap": 3607696,
+        "calls": 125,
+        "max": 11024
+      },
+      {
+        "frames": 160,
+        "documents": 4,
+        "nodes": 723,
+        "jsEventListeners": 50,
+        "heap": 3617972,
+        "calls": 169,
+        "max": 11024
+      }
+    ],
+    "rest": {
+      "mask": "",
+      "extraCalls": 0,
+      "glError": 0
+    }
+  }
+}

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--meta-->
+  </head>
+
+  <body class="kod">
+    <!--nav-->
+    <main>
+      <section class="cover">
+        <!--heading-->
+        <div class="collage">
+          <img
+            src="/work/kod/hero.webp"
+            alt="Античная скульптура, вышитый орнамент и архитектура в коллаже КОД"
+          />
+        </div>
+      </section>
+      <section id="demo">
+        <div class="section-head">
+          <div>
+            <p class="label">Интерактивный пример</p>
+            <h2>Афиша</h2>
+          </div>
+          <p><!--intro--></p>
+        </div>
+        <div class="row categories" role="group" aria-label="Направления афиши">
+          <button class="chip" aria-pressed="true">Все</button
+          ><button class="chip" aria-pressed="false">Выставки</button
+          ><button class="chip" aria-pressed="false">Лекции</button
+          ><button class="chip" aria-pressed="false">Мастер-классы</button
+          ><button class="chip" aria-pressed="false">События</button>
+        </div>
+        <div class="agenda" aria-live="polite">
+          <button>
+            <img loading="lazy" src="/work/kod/ornament-vase.webp" alt="" /><small
+              >Выставка / 12.04 — 30.06</small
+            ><b>Русский орнамент</b>
+          </button>
+          <button>
+            <img loading="lazy" src="/work/kod/columns.webp" alt="" /><small
+              >Лекция / 21.05 / 19:00</small
+            ><b>Искусство и город</b>
+          </button>
+          <button>
+            <img loading="lazy" src="/work/kod/pottery.webp" alt="" /><small
+              >Мастер-класс / 27.05 / 14:00</small
+            ><b>Керамика. От формы к смыслу</b>
+          </button>
+        </div>
+        <div id="empty" hidden>
+          <h3>В этой категории пока нет встреч</h3>
+          <button class="chip">Все события</button>
+        </div>
+        <dialog id="event" aria-labelledby="event-title">
+          <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+          <small></small>
+          <h2 id="event-title"></h2>
+          <p></p>
+        </dialog>
+      </section>
+      <section class="rooms">
+        <div>
+          <h2>Где проходит встреча</h2>
+          <p>
+            После выбора события можно заранее рассмотреть пространство центра. Выберите зал, чтобы
+            сменить фотографию.
+          </p>
+          <div class="spaces">
+            <button aria-pressed="true">Выставочный зал</button
+            ><button aria-pressed="false">Лекторий</button
+            ><button aria-pressed="false">Мастерская</button
+            ><button aria-pressed="false">Общее пространство</button>
+          </div>
+        </div>
+        <img loading="lazy" src="/work/kod/gallery-wide.webp" alt="Выставочный зал" />
+      </section>
+      <section class="cuts">
+        <div class="section-head">
+          <h2>Детали коллажа</h2>
+          <p>
+            На узком экране широкая композиция теряет детали. В обложке кейса кадр смещается к лицу
+            скульптуры, а вышивка и капитель остаются рядом. Оба фрагмента ниже сняты с одного
+            изображения.
+          </p>
+        </div>
+        <div class="fragments">
+          <figure>
+            <div></div>
+            <figcaption>01 / Ритм вышивки</figcaption>
+          </figure>
+          <figure>
+            <div></div>
+            <figcaption>02 / Архитектурная деталь</figcaption>
+          </figure>
+        </div>
+      </section>
+      <!--check-->
+      <!--gallery-->
+    </main>
+    <!--end-->
+  </body>
+</html>

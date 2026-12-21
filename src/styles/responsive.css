@@ -1,0 +1,479 @@
+@media (max-width: 980px) {
+  nav {
+    gap: 2vw;
+  }
+
+  .brand {
+    font-size: var(--font-base);
+    gap: 8px;
+  }
+
+  .contact,
+  nav button {
+    font-size: var(--font-small);
+  }
+
+  #choices {
+    gap: 6px;
+  }
+
+  .services .actions {
+    gap: 18px;
+  }
+
+  #choices button {
+    padding: 0.45em 0.7em;
+  }
+
+  .services .primary,
+  .prep .primary {
+    font-size: var(--font-small);
+    padding: 0.85em 1.25em;
+  }
+}
+@media (max-width: 760px) and (orientation: portrait), (max-width: 580px) {
+  :root {
+    --pad: 5.5vw;
+  }
+
+  header {
+    top: 2.6%;
+    gap: 16px;
+  }
+
+  .brand img {
+    width: 2em;
+  }
+
+  .contact {
+    display: block;
+    margin-left: auto;
+    font-size: 14px;
+  }
+
+  #menu i {
+    width: 22px;
+  }
+
+  nav.open {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.65em;
+  }
+
+  #status {
+    display: none;
+  }
+
+  footer {
+    bottom: 2%;
+  }
+
+  #map {
+    font-size: var(--font-small);
+  }
+
+  .home:after {
+    content: '';
+    background: linear-gradient(transparent 39%, #000b 56%, black 77%);
+    inset: 0;
+    position: absolute;
+    pointer-events: none;
+    z-index: var(--layer-under);
+  }
+
+  h1 {
+    top: 39%;
+    width: 93vw;
+  }
+
+  .intro {
+    top: 55%;
+  }
+
+  .intro p {
+    font-size: clamp(22px, 6vw, 30px);
+    width: 83vw;
+  }
+
+  .intro .actions {
+    gap: 2.4vh;
+    margin-top: 3.6vh;
+  }
+
+  .intro button {
+    font-size: 17px;
+  }
+
+  .inside,
+  .services .copy,
+  .prep .inside,
+  .faq .inside {
+    left: 6%;
+    width: 88%;
+    top: 49%;
+  }
+
+  .inside h2,
+  .services h2 {
+    font-size: clamp(29px, 8.75vw, 50px);
+    margin: 2vh 0;
+  }
+
+  .inside .actions,
+  .services .actions,
+  dialog .actions {
+    flex-direction: row;
+    gap: var(--gap-md);
+    flex-wrap: wrap;
+    margin-top: 2vh;
+  }
+
+  .inside .actions button,
+  .services .actions button,
+  .inside .link {
+    font-size: 14px;
+  }
+
+  .inside .primary,
+  .services .primary {
+    padding: 0.85em 1.15em;
+  }
+
+  .demo .inside p,
+  .prep .inside p,
+  .stepinfo p,
+  .service-info dl,
+  .copy .service-info p,
+  #faqs p,
+  #checklist label {
+    font-size: var(--font-small);
+    line-height: 1.34;
+  }
+
+  #flow {
+    display: block;
+    margin: 2.2vh 0;
+  }
+
+  #flow div {
+    display: grid;
+    gap: 6px;
+    grid-template-columns: 32% 1fr;
+    align-items: center;
+    padding: 1.3vh 0;
+  }
+
+  #flow strong {
+    font-size: 17px;
+    margin: 0;
+  }
+
+  #flow svg {
+    height: 16px;
+    width: 43px;
+    transform: rotate(90deg);
+    margin-left: 6%;
+  }
+
+  .services:before {
+    background: #010105d9;
+  }
+
+  .service-info dl {
+    display: block;
+    margin: 1.6vh 0;
+  }
+
+  .service-info dt {
+    margin: 1.35vh 0 0.25em;
+  }
+
+  #choices {
+    margin: 1.5vh 0 2vh;
+  }
+
+  .services .copy .service-info p {
+    margin: 0;
+  }
+
+  .services .copy {
+    padding: 0;
+  }
+
+  #steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 8px;
+    margin: 3.8vh 0;
+  }
+
+  #steps:before,
+  #steps:after {
+    display: none;
+  }
+
+  #steps button {
+    font-size: var(--font-base);
+    text-align: left;
+    padding: 3px 0 3px 22px;
+  }
+
+  #steps button .dot,
+  #steps button:last-child .dot {
+    left: 0;
+    right: auto;
+    width: 10px;
+    height: 10px;
+    top: 10px;
+  }
+
+  .stepinfo {
+    display: block;
+    min-height: 0;
+  }
+
+  .stepinfo p {
+    margin: 5px 0 2vh;
+  }
+
+  .dial {
+    display: none;
+  }
+
+  .prep .inside select {
+    margin-top: 2vh;
+  }
+
+  #checklist label {
+    padding: 0.56em 0;
+  }
+
+  .faq .inside {
+    position: static;
+    transform: none;
+  }
+
+  .faq .inside p,
+  .faq .inside button {
+    display: none;
+  }
+
+  .faq {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 11vh 6%;
+  }
+
+  #faqs {
+    position: static;
+    width: 100%;
+    transform: none;
+    max-height: 58dvh;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+
+  #faqs summary {
+    padding: 1.6vh 0;
+    font-size: var(--font-base);
+  }
+
+  #faqs p {
+    padding-bottom: 1.6vh;
+  }
+
+  .direct {
+    margin-top: 1em;
+  }
+
+  dialog .actions .primary {
+    font-size: var(--font-small);
+    padding: 0.83em 1.05em;
+  }
+
+  dialog .actions .link {
+    font-size: var(--font-small);
+  }
+}
+@media (max-height: 700px) {
+  .inside h2,
+  .services h2 {
+    margin: 1.4vh 0;
+  }
+
+  #choices {
+    margin: 1.5vh 0;
+  }
+
+  #checklist label {
+    padding: 0.35em 0;
+  }
+
+  .services .tag,
+  .demo .tag,
+  .prep .tag,
+  .steps .tag {
+    display: none;
+  }
+
+  .services .copy {
+    top: 50%;
+  }
+}
+@media (max-height: 570px) {
+  nav button,
+  .contact,
+  .brand {
+    font-size: 13px;
+  }
+
+  #map,
+  #forward {
+    font-size: 12px;
+  }
+
+  section:not(.home, .project, .about, .end) {
+    overflow: auto;
+    top: 13%;
+    height: 74%;
+  }
+
+  section:not(.home, .project, .about, .end) .inside,
+  section.services .copy,
+  .faq #faqs {
+    position: relative;
+    top: 0;
+    transform: none;
+    padding: 3px 0;
+  }
+
+  .faq {
+    padding: 0 6%;
+    display: block;
+  }
+
+  .faq .inside,
+  .faq #faqs {
+    left: 0;
+    width: 100%;
+  }
+
+  .faq .inside p,
+  .faq .inside button {
+    display: none;
+  }
+
+  #flow,
+  #steps {
+    margin: 2vh 0;
+  }
+
+  .intro {
+    top: 61%;
+  }
+
+  .intro .actions {
+    margin-top: 2.4vh;
+  }
+
+  .intro button {
+    font-size: 14px;
+  }
+
+  .intro p {
+    font-size: 18px;
+  }
+
+  .services .copy {
+    width: 86%;
+    left: 7%;
+    background: #0009;
+  }
+
+  .services h2 {
+    font-size: 27px;
+  }
+
+  .end h2,
+  .about h2 {
+    font-size: 8vh;
+  }
+
+  .end .direct {
+    margin-top: 0.5em;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media (min-width: 900px) {
+  #choices {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 36em;
+  }
+
+  #choices button {
+    padding: 0.58em 0.35em;
+  }
+}
+@media (max-width: 355px) {
+  .brand {
+    font-size: 14px;
+    gap: 4px;
+  }
+
+  .contact {
+    font-size: 13px;
+  }
+
+  header {
+    gap: 10px;
+  }
+
+  .services .copy,
+  .prep .inside,
+  .demo .inside,
+  .steps .inside {
+    max-height: 76dvh;
+    overflow: auto;
+  }
+
+  #choices button,
+  .services .actions button,
+  .inside .actions button {
+    font-size: 13px;
+  }
+
+  .services .actions,
+  .inside .actions {
+    gap: 10px;
+  }
+}
+@media (max-height: 570px) {
+  section:not(.home, .project, .about, .end) {
+    overscroll-behavior: auto;
+  }
+}
+@media (pointer: fine) {
+  html {
+    scroll-snap-type: none;
+  }
+}
+#light {
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+.shade {
+  opacity: 0.38;
+}
+#glass,
+.fallback {
+  filter: drop-shadow(0 0 6px #1a3bff3d);
+}

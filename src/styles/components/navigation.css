@@ -1,0 +1,82 @@
+header {
+  font-size: clamp(16px, 1.4vw, 28px);
+  top: 2.6%;
+}
+.contact {
+  font-size: 1em;
+  border: 0;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+.brand {
+  font: 850 1.07em var(--font-brand);
+  letter-spacing: -0.035em;
+}
+.brand img {
+  width: 2.4em;
+}
+nav {
+  gap: 2.6vw;
+}
+nav button {
+  white-space: nowrap;
+}
+h1 {
+  top: 44%;
+  width: min(91vw, 130vh);
+}
+.intro {
+  top: calc(44% + min(7vw, 13.4vh) + 8.5%);
+}
+.intro p {
+  font-size: clamp(22px, 2.45vw, 56px);
+  letter-spacing: -0.027em;
+}
+.intro .actions {
+  margin-top: 4.3vh;
+  gap: 2.8vw;
+}
+.intro button {
+  font-size: clamp(17px, 1.72vw, 35px);
+}
+.intro .primary {
+  padding: 0.75em 1.9em;
+}
+.intro .link {
+  border: 0;
+}
+footer {
+  bottom: 3.2%;
+}
+#status {
+  display: flex;
+  align-items: center;
+  gap: 1.05em;
+  font-size: clamp(12px, 1.05vw, 18px);
+  letter-spacing: 0.1em;
+}
+#status:before {
+  content: '';
+  width: 0.78em;
+  aspect-ratio: 1;
+  background: var(--blue);
+  box-shadow: 0 0 16px #455fff;
+  border-radius: 50%;
+}
+#map {
+  gap: 0.6em;
+  font: 500 clamp(16px, 1.39vw, 24px) I;
+  padding: 0.45em 0;
+  font-variant-numeric: tabular-nums;
+}
+#map i {
+  height: 2px;
+  background: currentColor;
+  width: 1.6em;
+}
+#forward {
+  font-size: 14px;
+}
+#forward i {
+  background: #050a18;
+}

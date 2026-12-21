@@ -1,0 +1,578 @@
+[
+  {
+    "name": "1603-brief.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 169099,
+    "percent": 11.708,
+    "whiteBefore": 4987,
+    "whiteChanged": 0
+  },
+  {
+    "name": "1603-case-1.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 101237,
+    "percent": 7.009,
+    "whiteBefore": 4290,
+    "whiteChanged": 0
+  },
+  {
+    "name": "1603-case-2.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 27003,
+    "percent": 1.87,
+    "whiteBefore": 4573,
+    "whiteChanged": 0
+  },
+  {
+    "name": "1603-map.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 157620,
+    "percent": 10.913,
+    "whiteBefore": 3176,
+    "whiteChanged": 0
+  },
+  {
+    "name": "1603-matcher.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 121996,
+    "percent": 8.447,
+    "whiteBefore": 8866,
+    "whiteChanged": 0
+  },
+  {
+    "name": "1603-scene-0.23.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 322692,
+    "percent": 22.342,
+    "whiteBefore": 4659,
+    "whiteChanged": 2645
+  },
+  {
+    "name": "1603-scene-0.5.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 309854,
+    "percent": 21.454,
+    "whiteBefore": 4199,
+    "whiteChanged": 2526
+  },
+  {
+    "name": "1603-scene-0.77.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 193859,
+    "percent": 13.422,
+    "whiteBefore": 2683,
+    "whiteChanged": 1010
+  },
+  {
+    "name": "1603-scene-0.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 262650,
+    "percent": 18.185,
+    "whiteBefore": 214193,
+    "whiteChanged": 1494
+  },
+  {
+    "name": "1603-scene-1.7.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 48002,
+    "percent": 3.324,
+    "whiteBefore": 27643,
+    "whiteChanged": 990
+  },
+  {
+    "name": "1603-scene-1.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 126953,
+    "percent": 8.79,
+    "whiteBefore": 32864,
+    "whiteChanged": 977
+  },
+  {
+    "name": "1603-scene-2.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 60138,
+    "percent": 4.164,
+    "whiteBefore": 27562,
+    "whiteChanged": 788
+  },
+  {
+    "name": "1603-scene-3.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 32975,
+    "percent": 2.283,
+    "whiteBefore": 33103,
+    "whiteChanged": 430
+  },
+  {
+    "name": "1603-scene-4.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 135070,
+    "percent": 9.352,
+    "whiteBefore": 16434,
+    "whiteChanged": 1319
+  },
+  {
+    "name": "1603-scene-5.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 69836,
+    "percent": 4.835,
+    "whiteBefore": 25386,
+    "whiteChanged": 430
+  },
+  {
+    "name": "1603-scene-6.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 113248,
+    "percent": 7.841,
+    "whiteBefore": 19421,
+    "whiteChanged": 430
+  },
+  {
+    "name": "1603-scene-7.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 101452,
+    "percent": 7.024,
+    "whiteBefore": 19358,
+    "whiteChanged": 430
+  },
+  {
+    "name": "1603-scene-8.25.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 107104,
+    "percent": 7.416,
+    "whiteBefore": 2125,
+    "whiteChanged": 611
+  },
+  {
+    "name": "1603-scene-8.5.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 67615,
+    "percent": 4.681,
+    "whiteBefore": 2702,
+    "whiteChanged": 870
+  },
+  {
+    "name": "1603-scene-8.75.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 117722,
+    "percent": 8.151,
+    "whiteBefore": 3065,
+    "whiteChanged": 1233
+  },
+  {
+    "name": "1603-scene-8.91.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 258346,
+    "percent": 17.887,
+    "whiteBefore": 3011,
+    "whiteChanged": 1179
+  },
+  {
+    "name": "1603-scene-8.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 153023,
+    "percent": 10.595,
+    "whiteBefore": 31548,
+    "whiteChanged": 560
+  },
+  {
+    "name": "1603-scene-9.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 243224,
+    "percent": 16.84,
+    "whiteBefore": 37152,
+    "whiteChanged": 1770
+  },
+  {
+    "name": "1603-service-1.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 140480,
+    "percent": 9.726,
+    "whiteBefore": 16641,
+    "whiteChanged": 1507
+  },
+  {
+    "name": "1603-service-2.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 138750,
+    "percent": 9.607,
+    "whiteBefore": 16624,
+    "whiteChanged": 1490
+  },
+  {
+    "name": "1603-service-3.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 137345,
+    "percent": 9.509,
+    "whiteBefore": 16599,
+    "whiteChanged": 1474
+  },
+  {
+    "name": "1603-service-4.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 140075,
+    "percent": 9.698,
+    "whiteBefore": 16491,
+    "whiteChanged": 1319
+  },
+  {
+    "name": "1603-service-5.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 139441,
+    "percent": 9.655,
+    "whiteBefore": 16144,
+    "whiteChanged": 1031
+  },
+  {
+    "name": "1603-step-1.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 70834,
+    "percent": 4.904,
+    "whiteBefore": 25388,
+    "whiteChanged": 430
+  },
+  {
+    "name": "1603-step-2.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 71595,
+    "percent": 4.957,
+    "whiteBefore": 25466,
+    "whiteChanged": 430
+  },
+  {
+    "name": "1603-step-3.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 71544,
+    "percent": 4.954,
+    "whiteBefore": 25864,
+    "whiteChanged": 430
+  },
+  {
+    "name": "1603-step-4.png",
+    "width": 1603,
+    "height": 901,
+    "pixelsChangedByMoreThanOne": 70656,
+    "percent": 4.892,
+    "whiteBefore": 25801,
+    "whiteChanged": 430
+  },
+  {
+    "name": "390-brief.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 21798,
+    "percent": 6.622,
+    "whiteBefore": 2373,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-case-1.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 24696,
+    "percent": 7.503,
+    "whiteBefore": 2134,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-case-2.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 18577,
+    "percent": 5.644,
+    "whiteBefore": 2205,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-map.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 21512,
+    "percent": 6.535,
+    "whiteBefore": 1418,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-matcher.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 5083,
+    "percent": 1.544,
+    "whiteBefore": 3840,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-0.23.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 78847,
+    "percent": 23.954,
+    "whiteBefore": 887,
+    "whiteChanged": 356
+  },
+  {
+    "name": "390-scene-0.5.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 95144,
+    "percent": 28.905,
+    "whiteBefore": 1089,
+    "whiteChanged": 564
+  },
+  {
+    "name": "390-scene-0.77.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 73826,
+    "percent": 22.429,
+    "whiteBefore": 611,
+    "whiteChanged": 86
+  },
+  {
+    "name": "390-scene-0.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 61571,
+    "percent": 18.705,
+    "whiteBefore": 14767,
+    "whiteChanged": 161
+  },
+  {
+    "name": "390-scene-1.7.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 40571,
+    "percent": 12.326,
+    "whiteBefore": 5204,
+    "whiteChanged": 41
+  },
+  {
+    "name": "390-scene-1.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 58537,
+    "percent": 17.784,
+    "whiteBefore": 4444,
+    "whiteChanged": 9
+  },
+  {
+    "name": "390-scene-2.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 46019,
+    "percent": 13.981,
+    "whiteBefore": 4736,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-3.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 20918,
+    "percent": 6.355,
+    "whiteBefore": 5739,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-4.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 28895,
+    "percent": 8.778,
+    "whiteBefore": 3442,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-5.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 27227,
+    "percent": 8.272,
+    "whiteBefore": 4471,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-6.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 49442,
+    "percent": 15.021,
+    "whiteBefore": 3073,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-7.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 49188,
+    "percent": 14.943,
+    "whiteBefore": 4752,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-8.25.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 58487,
+    "percent": 17.769,
+    "whiteBefore": 525,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-8.5.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 39004,
+    "percent": 11.85,
+    "whiteBefore": 620,
+    "whiteChanged": 98
+  },
+  {
+    "name": "390-scene-8.75.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 48091,
+    "percent": 14.61,
+    "whiteBefore": 553,
+    "whiteChanged": 31
+  },
+  {
+    "name": "390-scene-8.91.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 78227,
+    "percent": 23.766,
+    "whiteBefore": 548,
+    "whiteChanged": 26
+  },
+  {
+    "name": "390-scene-8.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 70350,
+    "percent": 21.373,
+    "whiteBefore": 7568,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-scene-9.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 75820,
+    "percent": 23.034,
+    "whiteBefore": 8043,
+    "whiteChanged": 32
+  },
+  {
+    "name": "390-service-1.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 34499,
+    "percent": 10.481,
+    "whiteBefore": 3445,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-service-2.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 33686,
+    "percent": 10.234,
+    "whiteBefore": 3455,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-service-3.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 30607,
+    "percent": 9.299,
+    "whiteBefore": 3439,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-service-4.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 30279,
+    "percent": 9.199,
+    "whiteBefore": 3465,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-service-5.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 30982,
+    "percent": 9.412,
+    "whiteBefore": 3433,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-step-1.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 28302,
+    "percent": 8.598,
+    "whiteBefore": 4512,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-step-2.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 28215,
+    "percent": 8.572,
+    "whiteBefore": 4454,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-step-3.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 27881,
+    "percent": 8.47,
+    "whiteBefore": 4605,
+    "whiteChanged": 0
+  },
+  {
+    "name": "390-step-4.png",
+    "width": 390,
+    "height": 844,
+    "pixelsChangedByMoreThanOne": 26052,
+    "percent": 7.915,
+    "whiteBefore": 4565,
+    "whiteChanged": 0
+  }
+]

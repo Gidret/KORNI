@@ -1,0 +1,32 @@
+@import './variables.css';
+@import './base/foundation.css';
+@import './components/header.css';
+@import './scenes/hero.css';
+@import './components/actions-and-footer.css';
+@import './scenes/projects.css';
+@import './scenes/choices.css';
+@import './components/fields.css';
+@import './base/compact.css';
+@import './base/layers.css';
+@import './base/scroll.css';
+@import './components/navigation.css';
+@import './scenes/layout.css';
+@import './scenes/automation.css';
+@import './scenes/process.css';
+@import './scenes/preparation.css';
+@import './scenes/faq.css';
+@import './components/modal.css';
+@import './responsive.css';
+@import './work.css';
+@import '../cases/transitions.css';
+:where(a, summary, input, select, textarea):focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}
+.art > img,
+#panel > img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}

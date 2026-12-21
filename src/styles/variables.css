@@ -1,0 +1,23 @@
+:root {
+  --page: #010205;
+  --blue: #8294ff;
+  --ice: #a6b8ff;
+  --sub: #c3c7d9;
+  --dialog-bg: #0b0e1b;
+  --field-bg: #13182d;
+  --field-border: #454e6e;
+  --selected-ink: #080915;
+  --track: #272f54;
+  --font-body: M, Arial, sans-serif;
+  --font-display: I, Arial, sans-serif;
+  --font-brand: I, M, sans-serif;
+  --font-base: 16px;
+  --font-small: 15px;
+  --layer-under: -1;
+  --layer-marker: 1;
+  --layer-nav: 4;
+  --gap-sm: 12px;
+  --gap-md: 15px;
+  --field-space: 12px;
+  --field-radius: 12px;
+}

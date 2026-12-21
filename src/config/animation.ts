@@ -1,0 +1,28 @@
+// Длительности в секундах, кроме таймеров DOM с суффиксом Ms.
+export const timing = {
+  maxDelta: 0.06,
+  finalRate: 1.14,
+  cursorAt60Hz: 0.075,
+  leafOpening: 0.55,
+  settleMs: 260,
+  settleThreshold: 0.07,
+  heroSnap: 0.95,
+  finalSnap: 0.09,
+  tolerance: 0.002,
+  idleFrame: 0.028,
+  demoMs: 850,
+  reducedDemoMs: 20,
+  transition: { reach: 0.67, slope: 3.55, travel: 90, minInteractiveOpacity: 0.08 },
+  hero: {
+    delay: 0.11,
+    fade: 0.27,
+    travel: 65,
+    introEnd: 0.2,
+    shade: 0.38,
+    shadeSpeed: 6,
+    advanceAt: 0.94,
+  },
+  firstProject: { start: 0.59, fade: 0.32, travel: 31 },
+  beforeContact: { delay: 0.03, fade: 0.35, travel: 32 },
+  contact: { start: 0.53, fade: 0.4, travel: 19 },
+}

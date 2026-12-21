@@ -1,0 +1,72 @@
+.inside,
+.dial,
+#faqs {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 8%;
+  width: 84%;
+}
+.inside h2,
+.services h2 {
+  font-size: clamp(35px, min(5.35vw, 9vh), 120px);
+  line-height: 1.06;
+  margin: 2.6vh 0;
+}
+.inside p,
+.copy .service-info p,
+.service-info dl,
+.options button,
+#checklist label,
+#faqs p,
+.stepinfo p {
+  font-size: clamp(16px, 1.21vw, 25px);
+  line-height: 1.45;
+  letter-spacing: -0.012em;
+  color: var(--sub);
+  max-width: 55ch;
+}
+.services .copy {
+  width: 48%;
+  left: 47%;
+}
+.services h2 {
+  font-size: min(4.6vw, 8vh);
+}
+#choices {
+  margin: 2.7vh 0;
+  gap: 9px;
+}
+#choices button {
+  font-size: clamp(14px, 1.05vw, 20px);
+}
+.service-info dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 1.4vh 1.9vw;
+  margin: 2vh 0;
+}
+.service-info dt {
+  font-weight: 700;
+  color: #fff;
+}
+.service-info dd {
+  margin: 0;
+}
+.copy .service-info p {
+  min-height: 0;
+}
+.inside .actions,
+.services .actions,
+dialog .actions {
+  justify-content: flex-start;
+  margin-top: 3.2vh;
+  gap: 1.8vw;
+}
+.services .link,
+.inside .link {
+  font-size: clamp(15px, 1.14vw, 24px);
+}
+#choices button:hover {
+  border-color: var(--blue);
+}

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--meta-->
+  </head>
+  <body class="hackathon">
+    <!--nav-->
+    <main>
+      <section class="cover">
+        <!--heading-->
+        <div class="catalog-shot">
+          <img
+            src="/work/hackathon/catalog.webp"
+            alt="Фильтры и чёрные карточки в каталоге (hackathon.agg)"
+          />
+          <div aria-hidden="true" class="dots"></div>
+        </div>
+      </section>
+      <section id="examples" aria-labelledby="examples-title">
+        <div class="section-head">
+          <div>
+            <p class="label">Снимок каталога · 20 декабря 2026</p>
+            <h2 id="examples-title">Что видно до подачи заявки</h2>
+          </div>
+          <p><!--intro--></p>
+        </div>
+        <div class="archive">
+          <article>
+            <p class="origin">Codenrock</p>
+            <h3>Tech Arena Arts &amp; Design 2026</h3>
+            <p class="topics"><span>UI/UX</span><span>3D / Motion</span></p>
+            <p>
+              Один конкурс виден сразу в двух направлениях. Его найдут и дизайнер интерфейсов, и
+              моушн-дизайнер.
+            </p>
+            <p class="deadline">Регистрация до <time datetime="2026-12-20">20 декабря 2026</time></p>
+          </article>
+          <article>
+            <p class="origin">All Cups</p>
+            <h3>Всероссийская олимпиада по искусственному интеллекту 2027</h3>
+            <p class="topics"><span>AI / ML</span></p>
+            <p>
+              Можно добавить олимпиаду в избранное и перенести дедлайн в календарь с напоминанием за
+              день.
+            </p>
+            <p class="deadline">Регистрация до <time datetime="2027-10-05">5 октября 2027</time></p>
+          </article>
+          <article>
+            <p class="origin">Перечень Минпросвещения</p>
+            <h3>III Всероссийская олимпиада по программированию «Мастер кода»</h3>
+            <p class="topics"><span>Программирование</span><span>III уровень</span></p>
+            <p>
+              В перечне указан учебный год 2026/27. Точную дату приёма заявок нужно уточнить у
+              организатора.
+            </p>
+            <p class="deadline">Срок регистрации неизвестен</p>
+          </article>
+        </div>
+        <p class="note">
+          Даты приведены по сохранённым карточкам. Перед подачей заявки проверьте условия у организатора.
+        </p>
+        <aside class="channels" aria-label="Как следить за событиями">
+          <div>
+            <h3>На сайте</h3>
+            <p>
+              Выберите направление и площадку, оставьте бесплатные события или конкурсы с призами.
+              Отсортируйте результаты по ближайшему дедлайну.
+            </p>
+          </div>
+          <div>
+            <h3>В Telegram-боте</h3>
+            <p>
+              Откройте «Новые за 24ч», чтобы увидеть свежие анонсы. В главном меню можно подписаться на
+              уведомления о новых соревнованиях или отключить их.
+            </p>
+          </div>
+        </aside>
+      </section>
+      <section id="demo">
+        <div class="section-head">
+          <div>
+            <p class="label">Интерактивный пример</p>
+            <h2>Как меняется лента после отбора</h2>
+          </div>
+          <p>
+            Проследите за пятью анонсами. В примере одна регистрация уже закрыта. Остальные события
+            появятся в порядке ближайшего дедлайна.
+          </p>
+        </div>
+        <div class="collect">
+          <div class="row">
+            <button id="collect" class="solid">Показать сбор событий</button>
+            <p class="note">Вымышленные события. День отбора — 1 марта 2027 года.</p>
+          </div>
+          <div class="row" id="stages">
+            <span>Источники</span><span>Формат даты</span><span>Проверка срока</span><span>Каталог</span>
+          </div>
+          <div id="stream"></div>
+          <p id="result" role="status"></p>
+        </div>
+      </section>
+      <section id="catalog">
+        <h2>Найдите бесплатный конкурс по фронтенду</h2>
+        <p>Подберите событие и сохраните срок регистрации. Все записи в примере тестовые.</p>
+        <div class="filters">
+          <label
+            >Направление<select id="track">
+              <option value="">Все направления</option>
+              <option>Фронтенд</option>
+              <option>Дизайн</option>
+              <option>Данные</option>
+            </select></label
+          >
+          <label
+            >Площадка<select id="source">
+              <option value="">Все площадки</option>
+              <option>Афиша А</option>
+              <option>Афиша Б</option>
+            </select></label
+          >
+          <label
+            >Регистрация до<select id="due">
+              <option value="">Любой срок</option>
+              <option value="2027-03-10">10 марта</option>
+              <option value="2027-03-20">20 марта</option>
+              <option value="2027-03-31">31 марта</option>
+            </select></label
+          >
+          <label class="check"><input type="checkbox" id="free" /> Бесплатно</label>
+          <label class="check"><input type="checkbox" id="prizes" /> С призами</label>
+          <button id="favorites" class="chip" aria-pressed="false">Избранное</button
+          ><button id="clear">Сбросить</button>
+        </div>
+        <p id="total" role="status"></p>
+        <div id="cards"></div>
+        <div id="empty" hidden>
+          <h3>Подходящих событий нет</h3>
+          <p></p>
+          <button class="chip">Сбросить фильтры</button>
+        </div>
+        <dialog id="contest" aria-labelledby="contest-title">
+          <form method="dialog"><button class="close" aria-label="Закрыть">×</button></form>
+          <small>Тестовое событие</small>
+          <h2 id="contest-title"></h2>
+          <p></p>
+          <div class="row">
+            <button class="chip" id="save" aria-pressed="false">В избранное</button
+            ><button class="solid" id="calendar">Скачать тестовый .ics</button>
+          </div>
+        </dialog>
+      </section>
+      <!--check-->
+      <!--gallery-->
+    </main>
+    <!--end-->
+  </body>
+</html>

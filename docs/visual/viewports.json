@@ -1,0 +1,236 @@
+[
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 375,
+    "height": 667,
+    "canvas": [
+      375,
+      667
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 375,
+    "height": 667,
+    "canvas": [
+      375,
+      667
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 390,
+    "height": 844,
+    "canvas": [
+      390,
+      844
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 390,
+    "height": 844,
+    "canvas": [
+      390,
+      844
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 430,
+    "height": 932,
+    "canvas": [
+      430,
+      932
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 430,
+    "height": 932,
+    "canvas": [
+      430,
+      932
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 768,
+    "height": 1024,
+    "canvas": [
+      768,
+      1024
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 768,
+    "height": 1024,
+    "canvas": [
+      768,
+      1024
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 1366,
+    "height": 768,
+    "canvas": [
+      1366,
+      768
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 1366,
+    "height": 768,
+    "canvas": [
+      1366,
+      768
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 1440,
+    "height": 900,
+    "canvas": [
+      1440,
+      900
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 1440,
+    "height": 900,
+    "canvas": [
+      1440,
+      900
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 1603,
+    "height": 901,
+    "canvas": [
+      1603,
+      901
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 1603,
+    "height": 901,
+    "canvas": [
+      1603,
+      901
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 1920,
+    "height": 1080,
+    "canvas": [
+      1920,
+      1080
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 1920,
+    "height": 1080,
+    "canvas": [
+      1920,
+      1080
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "hero",
+    "scroll": 0,
+    "width": 2560,
+    "height": 1440,
+    "canvas": [
+      2560,
+      1440
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  },
+  {
+    "scene": "contact",
+    "scroll": 9,
+    "width": 2560,
+    "height": 1440,
+    "canvas": [
+      2560,
+      1440
+    ],
+    "error": 0,
+    "overflow": 0,
+    "svgInside": true
+  }
+]

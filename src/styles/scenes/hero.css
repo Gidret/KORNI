@@ -1,0 +1,32 @@
+section {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+  position: absolute;
+}
+.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+h1 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+h1 svg {
+  display: block;
+  width: 100%;
+}
+.intro {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+}
+.intro p {
+  font-weight: 700;
+  text-shadow:
+    0 0 14px black,
+    0 1px 5px black;
+}

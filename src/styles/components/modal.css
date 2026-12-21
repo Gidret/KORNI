@@ -1,0 +1,73 @@
+dialog {
+  width: min(580px, 94vw);
+  padding: clamp(20px, 3vw, 42px);
+  overscroll-behavior: contain;
+}
+dialog p {
+  margin: 0.5em 0 1.15em;
+}
+dialog .actions {
+  gap: 19px;
+  margin-top: 16px;
+}
+dialog .actions .primary {
+  margin: 0;
+  font-size: var(--font-base);
+  padding: 0.95em 1.5em;
+}
+dialog .link {
+  font-size: var(--font-base);
+}
+dialog .close {
+  position: sticky;
+  display: block;
+  top: 0;
+  float: right;
+  border-radius: 30px;
+  background: #191d32;
+  height: 42px;
+  line-height: 38px;
+}
+dialog h2 {
+  margin-top: 4px;
+  max-width: 88%;
+}
+#extra {
+  display: flex;
+  gap: 14px;
+}
+#extra label {
+  margin: 0 0 10px;
+  width: 48%;
+}
+#extra input {
+  background: var(--field-bg);
+  border-radius: var(--field-radius);
+  border: 1px solid var(--field-border);
+  padding: var(--field-space);
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  font-size: var(--font-base);
+}
+#materials:empty {
+  display: none;
+}
+#hint,
+#materials {
+  font-size: var(--font-small);
+}
+.options {
+  margin: 12px 0 24px;
+}
+.options button {
+  width: 100%;
+  border-bottom: 1px solid #363e67;
+  text-align: left;
+  display: block;
+  padding: 13px 0;
+}
+.options button:hover,
+.options button[aria-current] {
+  color: var(--ice);
+}

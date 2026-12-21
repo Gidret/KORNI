@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--meta-->
+  </head>
+  <body class="sweetshop">
+    <!--nav-->
+    <main>
+      <section class="studio">
+        <div class="cover">
+          <!--heading-->
+          <div class="model">
+            <div class="stage">
+              <img
+                id="poster"
+                src="/work/sweetshop/cake.webp"
+                alt="Три яруса торта SweetShop с глазурью, ягодами и свечами"
+              />
+              <canvas
+                hidden
+                tabindex="0"
+                aria-label="Торт в 3D. Вращайте стрелками влево и вправо"
+              ></canvas>
+              <div id="layers" hidden>
+                <span>Глазурь</span><span id="filling">Клубничный мусс</span><span>Бисквит</span>
+              </div>
+            </div>
+            <div class="model-tools row">
+              <button id="split" class="chip" aria-pressed="false">Показать начинку</button
+              ><button id="reset" class="chip" hidden>Сбросить ракурс</button>
+            </div>
+          </div>
+          <div id="flavors">
+            <p class="label" id="taste">Клубничный мусс</p>
+            <div class="row" role="group" aria-label="Вкус торта">
+              <button class="chip" aria-pressed="true">Клубника</button
+              ><button class="chip" aria-pressed="false">Лаванда</button
+              ><button class="chip" aria-pressed="false">Фисташка</button
+              ><button class="chip" aria-pressed="false">Персик</button>
+            </div>
+            <p id="gesture" class="note">Интерактивный пример с палитрами витрины.</p>
+          </div>
+        </div>
+      </section>
+      <section id="demo">
+        <div class="section-head">
+          <div>
+            <p class="label">Интерактивный пример</p>
+            <h2>Как заказать торт</h2>
+          </div>
+          <p><!--intro--></p>
+        </div>
+        <div class="purchase">
+          <div>
+            <p class="label" id="stage-name"></p>
+            <h3 id="product"></h3>
+            <div id="quantity" class="row" hidden>
+              <button class="chip" id="minus" aria-label="Уменьшить количество">−</button
+              ><output id="count">1</output
+              ><button class="chip" id="plus" aria-label="Увеличить количество">+</button>
+            </div>
+            <p id="cart-copy" aria-live="polite"></p>
+          </div>
+          <div class="row">
+            <button class="solid" id="order"></button><button id="restart">Сначала</button>
+          </div>
+        </div>
+        <p class="note">
+          В примере используются тестовые цены. Регистрация, оплата и передача заказа отключены.
+        </p>
+        <article class="seller">
+          <h3>Что видит продавец</h3>
+          <div>
+            <p>
+              На публичной витрине можно изучить десерты. В серверной версии продавец может добавить
+              товар и загрузить 3D-модель. Общий журнал покупок доступен администратору.
+            </p>
+            <label
+              >Название десерта в тестовом каталоге<input
+                id="listing"
+                maxlength="65"
+                placeholder="Например, клубничное облако"
+            /></label>
+            <button class="chip" id="list-product">Обновить витрину</button>
+            <p id="listed" role="status"></p>
+          </div>
+        </article>
+      </section>
+      <!--check-->
+      <!--gallery-->
+    </main>
+    <!--end-->
+  </body>
+</html>

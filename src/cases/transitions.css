@@ -1,0 +1,16 @@
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-group(*) {
+    animation-duration: 0.58s;
+    animation-timing-function: cubic-bezier(0.22, 0.75, 0.25, 1);
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.48s;
+  }
+  ::view-transition-old(work-kod),
+  ::view-transition-old(work-sweetshop),
+  ::view-transition-old(work-hide),
+  ::view-transition-old(work-hackathon) {
+    animation-duration: 0.5s;
+  }
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--meta-->
+  </head>
+  <body class="hide">
+    <!--nav-->
+    <main>
+      <section class="cover">
+        <!--heading-->
+        <div class="console">
+          <div class="rail" aria-hidden="true">
+            <span>Редактор</span><i></i><span>По расписанию</span><i></i><span>Лента</span>
+          </div>
+          <div class="window">
+            <img id="forum" src="/work/hide/feed.webp" alt="Общая лента Hide с тестовыми темами" />
+          </div>
+          <div class="views row">
+            <button class="chip" aria-pressed="true">Лента</button
+            ><button class="chip" aria-pressed="false">Редактор</button
+            ><span class="note">Тестовые данные</span>
+          </div>
+        </div>
+      </section>
+      <section id="demo">
+        <div class="section-head">
+          <div>
+            <p class="label">Интерактивный пример</p>
+            <h2>Тема на потом</h2>
+          </div>
+          <p><!--intro--></p>
+        </div>
+        <div class="workspace">
+          <div class="modes row">
+            <button class="chip" aria-pressed="true">Глазами автора</button
+            ><button class="chip" aria-pressed="false">Внутри сервиса</button>
+          </div>
+          <div class="panes">
+            <div>
+              <form id="editor">
+                <label
+                  >Заголовок темы<input
+                    id="subject"
+                    maxlength="95"
+                    required
+                    value="Как подготовить сайт к запуску?"
+                /></label>
+                <div class="fields">
+                  <label
+                    >Раздел<select id="section">
+                      <option>Веб-разработка</option>
+                      <option>Графика</option>
+                      <option>Программирование</option>
+                    </select></label
+                  >
+                  <label
+                    >Время публикации<select id="schedule">
+                      <option value="12:00">Сегодня в 12:00</option>
+                      <option value="18:00">Сегодня в 18:00</option>
+                      <option value="09:00">Сейчас</option>
+                    </select></label
+                  >
+                </div>
+                <button class="solid" id="publish">Опубликовать</button>
+              </form>
+              <div id="service" hidden>
+                <div id="status-line" class="label"></div>
+                <h3 id="status-head"></h3>
+                <p id="status-detail"></p>
+              </div>
+            </div>
+            <div id="reader">
+              <div class="row">
+                <h3>Общая лента</h3>
+                <time>09:00</time>
+              </div>
+              <div id="feed" aria-live="polite"></div>
+              <p class="note" id="owner"></p>
+            </div>
+          </div>
+          <div class="timebar row">
+            <button class="solid" id="fast" disabled>Перемотать время</button
+            ><button id="again">Начать заново</button>
+            <span class="note">Локальная симуляция без отправки на форум</span>
+          </div>
+        </div>
+      </section>
+      <!--check-->
+      <!--gallery-->
+    </main>
+    <!--end-->
+  </body>
+</html>

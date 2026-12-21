@@ -1,0 +1,45 @@
+export type Quality = 'high' | 'medium' | 'low'
+export const visual = {
+  material: {
+    opacity: 0.95,
+    fresnel: 1.08,
+    roughness: 0.2,
+    ior: 1.48,
+    refraction: 1,
+    reflection: 0.88,
+    absorption: 1.22,
+    specular: 1.12,
+    transmission: 0.84,
+    emission: 0.92,
+    distortion: 0.63,
+    internalGlow: 0.87,
+  },
+  lighting: {
+    direction: -0.54,
+    intensity: 1,
+    rim: 1.05,
+    glow: 0.94,
+    bloomThreshold: 0.32,
+    bloomRadius: 1,
+    exposure: 1.02,
+  },
+  energy: { speed: 0.46, density: 1.32, brightness: 0.86, trail: 0.14, fibers: 1 },
+  physics: {
+    wind: 0.84,
+    frequency: 1.06,
+    stiffness: 86,
+    damping: 16,
+    inertia: 0.7,
+    cursor: 0.82,
+    breath: 1,
+  },
+  geometry: { root: 1, branch: 1, fiberCount: 5, curvature: 0.36, detail: 1 },
+  camera: { zoom: 1, rotation: 0, parallax: 1, smoothing: 1, focus: 1 },
+  animation: { growth: 1, leafOpening: 0.55, smoothness: 1 },
+  quality: 'auto' as Quality | 'auto',
+}
+export const levels = {
+  high: { dpr: 1.75, resolution: 1, detail: 1, glow: 1, fibers: 5 },
+  medium: { dpr: 1.4, resolution: 0.9, detail: 0.78, glow: 0.78, fibers: 3 },
+  low: { dpr: 1.1, resolution: 0.8, detail: 0.56, glow: 0.62, fibers: 2 },
+}

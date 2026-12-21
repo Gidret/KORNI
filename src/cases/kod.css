@@ -1,0 +1,230 @@
+html {
+  --base: #f2eee4;
+  --ink: #181511;
+  --tone: #881122;
+  --round: 0px;
+  --blue: #203fb4;
+}
+.cover {
+  min-height: 84svh;
+  isolation: isolate;
+}
+.heading {
+  padding-block: 3rem;
+}
+h1 {
+  font-size: min(21.5vw, 37svh);
+  line-height: 0.81;
+  letter-spacing: -0.095em;
+  font-weight: 790;
+  margin-left: -0.07em;
+}
+.lead {
+  max-width: 18ch;
+  font-size: clamp(1.45rem, 2.7vw, 3rem);
+}
+.collage {
+  position: absolute;
+  right: calc(-1 * var(--gutter));
+  bottom: 0;
+  width: 94%;
+  z-index: -1;
+  view-transition-name: work-kod;
+  pointer-events: none;
+}
+.collage img {
+  width: 100%;
+}
+.cover:after {
+  position: absolute;
+  content: '';
+  height: 6px;
+  bottom: 0;
+  width: 100%;
+  transform-origin: left;
+  background: linear-gradient(to right, var(--tone) 45%, var(--blue) 45%);
+  animation: thread 0.75s ease-out;
+}
+@keyframes thread {
+  from {
+    transform: scaleX(0);
+  }
+}
+h2 {
+  font-weight: 710;
+  letter-spacing: -0.08em;
+}
+#demo .label {
+  margin-bottom: 1rem;
+}
+#demo h2 {
+  font-size: clamp(4.4rem, 10vw, 10rem);
+  text-transform: uppercase;
+}
+.categories {
+  gap: 0.55em;
+}
+.categories .chip {
+  border-radius: 3rem;
+}
+.categories .chip[aria-pressed='true'] {
+  background: var(--blue);
+}
+.agenda,
+.rooms,
+.fragments {
+  display: grid;
+  gap: 2vw;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  margin-top: 2.3rem;
+  align-items: start;
+}
+.agenda button {
+  text-align: left;
+  display: grid;
+  gap: 0.8rem;
+}
+.agenda button:not([hidden]):only-child,
+.agenda:has([hidden]) button:not([hidden]) {
+  grid-column: 1/-1;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1rem 5vw;
+  align-items: end;
+}
+.agenda:has([hidden]) button img {
+  grid-row: span 2;
+}
+.agenda:has([hidden]) b {
+  align-self: start;
+  font-size: clamp(1.8rem, 4vw, 4rem);
+}
+.agenda img,
+.rooms img {
+  width: 100%;
+  aspect-ratio: 1.4;
+  object-fit: cover;
+  border-radius: 0 5vw 0 0;
+}
+.agenda button:first-child img {
+  aspect-ratio: 1.14;
+  border-radius: 7vw 0;
+}
+.agenda b {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5em;
+  font-size: clamp(1.25rem, 2.25vw, 2.6rem);
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+}
+.agenda b:after,
+.spaces [aria-pressed='true']:after {
+  content: '↗';
+  color: var(--tone);
+}
+.agenda button:hover,
+.spaces button:hover {
+  color: var(--blue);
+}
+small {
+  color: var(--tone);
+  text-transform: uppercase;
+  font-weight: 580;
+}
+#empty button,
+.rooms p,
+.spaces {
+  margin-top: 1.6rem;
+}
+.rooms {
+  grid-template-columns: 1fr 1.5fr;
+  gap: 5vw;
+  margin-top: 7rem;
+}
+.rooms img {
+  border-radius: 0 0 0 10vw;
+}
+.spaces button {
+  display: flex;
+  width: 100%;
+  padding: 0.7em 0;
+  border-top: 1px solid var(--line);
+  justify-content: space-between;
+}
+.spaces [aria-pressed='true'] {
+  color: var(--tone);
+  font-weight: 650;
+}
+.fragments {
+  grid-template-columns: 1.6fr 1fr;
+  align-items: end;
+}
+.fragments figure div {
+  aspect-ratio: 2;
+  background: url(/work/kod/hero.webp) 35% 65%/320% auto;
+}
+.fragments figure + figure div {
+  aspect-ratio: 1.1;
+  background-position: 100% 98%;
+  background-size: 495%;
+}
+@media (min-width: 851px) and (min-aspect-ratio: 19/10) {
+  .collage {
+    width: 77%;
+  }
+  .cover {
+    min-height: 90svh;
+  }
+}
+@media (max-width: 850px) {
+  .cover {
+    min-height: 0;
+  }
+  .heading {
+    padding: 0;
+  }
+  h1 {
+    font-size: 29vw;
+  }
+  .collage {
+    position: relative;
+    width: calc(100% + 2 * var(--gutter));
+    right: 0;
+    margin: -4vw calc(-1 * var(--gutter)) 0;
+    overflow: hidden;
+  }
+  .collage img {
+    max-width: none;
+    width: 143%;
+    margin-left: -43%;
+    margin-top: -10%;
+  }
+  .agenda,
+  .rooms {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .agenda:has([hidden]) button:not([hidden]) {
+    grid-template-columns: 1fr;
+  }
+  .agenda button:first-child img,
+  .agenda img {
+    aspect-ratio: 1.64;
+  }
+  .fragments {
+    grid-template-columns: 1fr 1fr;
+  }
+  .fragments figure div {
+    aspect-ratio: 0.82;
+    background-size: 495%;
+  }
+  .fragments figure + figure div {
+    aspect-ratio: 0.8;
+    background-size: 575%;
+  }
+}
+@media (min-width: 851px) {
+  h1 {
+    font-size: min(18.6vw, 33svh);
+  }
+}

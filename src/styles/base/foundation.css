@@ -1,0 +1,77 @@
+@font-face {
+  font-family: M;
+  src: url(/fonts/Manrope_700Bold.ttf);
+  font-weight: 700;
+}
+@font-face {
+  font-family: M;
+  src: url(/fonts/Manrope_400Regular.ttf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: I;
+  src: url(/fonts/Inter.woff2);
+  font-weight: 100 900;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: var(--page);
+  color: white;
+  scrollbar-width: none;
+  font: var(--font-base) var(--font-body);
+}
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}
+button:hover {
+  color: #aabaff;
+}
+.world,
+canvas,
+.shade,
+section {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.world {
+  isolation: isolate;
+}
+.shade {
+  pointer-events: none;
+  background: linear-gradient(#010103bb, transparent 15%, transparent 84%, #010103bb);
+}
+header,
+footer,
+nav,
+.actions,
+.brand,
+#forward,
+#map {
+  display: flex;
+  align-items: center;
+}

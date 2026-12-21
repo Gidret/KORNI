@@ -1,0 +1,48 @@
+.faq .inside {
+  width: 32%;
+}
+.faq .inside button {
+  margin-top: 4vh;
+}
+#faqs {
+  left: 44%;
+  width: 49%;
+}
+details {
+  border-bottom: 1px solid #323653;
+}
+summary {
+  font-weight: 700;
+  font-size: clamp(17px, 1.38vw, 30px);
+  cursor: pointer;
+  padding: 2vh 0;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--gap-sm);
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary:after {
+  content: '+';
+  color: var(--ice);
+  font: 400 1.45em/1 I;
+}
+details[open] summary:after {
+  content: '−';
+}
+details[open] summary {
+  color: var(--ice);
+}
+#faqs p {
+  padding: 0 1vw 2.3vh 0;
+}
+.direct {
+  display: block;
+  color: var(--ice);
+  margin-top: 1.7em;
+  font-size: clamp(16px, 1.4vw, 28px);
+  width: fit-content;
+}

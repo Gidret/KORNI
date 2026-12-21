@@ -1,0 +1,127 @@
+:host {
+  all: initial;
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 1000;
+  width: min(356px, calc(100vw - 24px));
+  font:
+    13px/1.45 system-ui,
+    sans-serif;
+  color: #eef2ff;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+aside {
+  background: rgba(10, 14, 30, 0.97);
+  border: 1px solid #35416b;
+  border-radius: 15px;
+  max-height: calc(100dvh - 24px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 20px 55px #0009;
+}
+header,
+nav,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 12px;
+}
+header {
+  justify-content: space-between;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+nav {
+  padding-top: 0;
+}
+nav button {
+  flex: 1;
+}
+button,
+select {
+  color: inherit;
+  border: 1px solid #313d61;
+  border-radius: 7px;
+  background: #171f37;
+  font: inherit;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+button:hover,
+button[aria-pressed='true'] {
+  background: #8294ff;
+  color: #080e1d;
+}
+main {
+  padding: 0 12px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+details {
+  padding: 7px 0;
+  border-top: 1px solid #28324e;
+}
+summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: #c6d4ff;
+  margin-bottom: 5px;
+}
+label {
+  display: grid;
+  grid-template-columns: 1fr 118px 40px;
+  align-items: center;
+  gap: 4px;
+  min-height: 29px;
+  font-size: 12px;
+}
+input {
+  width: 100%;
+  min-width: 0;
+  accent-color: #839cff;
+}
+input[type='checkbox'] {
+  justify-self: end;
+  width: 20px;
+}
+output {
+  text-align: right;
+  font: 11px monospace;
+}
+address {
+  font: 11px/1.6 monospace;
+  color: #bcceff;
+  padding: 4px 12px 9px;
+}
+footer {
+  flex-wrap: wrap;
+}
+footer button {
+  font-size: 12px;
+}
+section[hidden],
+aside[hidden],
+canvas[hidden] {
+  display: none;
+}
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: -1;
+}
+
+::slotted(div) {
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  background: #46d5ff85;
+}
